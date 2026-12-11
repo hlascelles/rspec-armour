@@ -20,11 +20,11 @@ jobs:
         - '4.0.3'
 
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v6.1.0
       with:
         persist-credentials: false
     - name: Set up Ruby
-      uses: ruby/setup-ruby@v1
+      uses: ruby/setup-ruby@v1.348.0
       with:
         ruby-version: ${{ matrix.ruby }}
         bundler-cache: true
